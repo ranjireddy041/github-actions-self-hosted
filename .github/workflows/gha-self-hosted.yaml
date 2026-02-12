@@ -1,0 +1,15 @@
+name: gha selfhosted
+
+on:
+ push
+
+jobs:
+  test-self-hosted:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        
+      - name: testing self-hosted runner
+        run: echo "Hello GitHub Actions"
